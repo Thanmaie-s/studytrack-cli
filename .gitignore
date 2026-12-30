@@ -1,0 +1,6 @@
+/studytrack
+/tasks.tsv
+/tasks.tsv.tmp
+*.o
+*.exe
+.DS_Store
